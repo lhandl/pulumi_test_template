@@ -1,0 +1,10 @@
+name: mein-standard-template
+description: Eine Vorlage für unsere Standard-Webanwendungen.
+runtime: yaml
+
+# DIESER ABSCHNITT IST ENTSCHEIDEND:
+# Er sagt Pulumi, woher es den Code für die wiederverwendbare
+# Component (den "Baustein") beziehen soll.
+packages:
+  meine-component:
+    git: github.com/ihre-firma/meine-component@v1.0.0
